@@ -365,7 +365,9 @@
     dragPointerId = e.pointerId
     dragStartX = e.clientX
     dragStartScroll = window.scrollY
-    film.setPointerCapture?.(e.pointerId)
+    // Keep taps on the preview button. Drag events still bubble up to the film.
+    const captureTarget = e.target.closest('.screen') || film
+    captureTarget.setPointerCapture?.(e.pointerId)
     film.classList.add('is-dragging')
   })
 
