@@ -17,7 +17,7 @@
         </span>
       </div>
       <div class="hud-bottom">
-        <span>SHZ.OS · 2026</span>
+        <span>SHZ.OS · 2027</span>
       </div>
     </div>
     <button type="button" class="intro-audio-toggle" aria-label="Toggle intro music and sound effects" aria-pressed="true"><svg viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5V4l7-1.5V11"/><circle cx="4.5" cy="12.5" r="1.5"/><circle cx="11.5" cy="11" r="1.5"/></svg> <span>AUDIO [ON]</span></button>

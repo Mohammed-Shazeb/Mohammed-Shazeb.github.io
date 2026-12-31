@@ -353,7 +353,7 @@
       
       <a href="#home" data-magnetic>Back to top <span>↑</span></a>
     </div>`
-  footer.querySelector('.copy-mark').textContent = '© ' + new Date().getFullYear() + ' ' + name + ' · All rights reserved'
+  footer.querySelector('.copy-mark').textContent = '© ' + Math.max(2027, new Date().getFullYear()) + ' ' + name + ' · All rights reserved'
 
   const networks = footer.querySelector('.networks')
   let idx = 1
