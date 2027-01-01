@@ -25,20 +25,17 @@
             </div>
             <div class="card-hand-wrap">
               <div class="card-hand" role="group" aria-label="Three styled portrait cards — click to cycle">
-                <button type="button" class="hand-card" data-card="0" data-cursor="FLIP" aria-label="Show card 1: Peak">
+                <button type="button" class="hand-card" data-card="0" data-cursor="FLIP" aria-label="Show card 1">
                   <img src="shots/card-1.png" alt="Shazeb on a snowy mountain peak in Minecraft IRL style" decoding="async">
-                  <span class="card-chip">01 / PEAK</span>
                 </button>
-                <button type="button" class="hand-card is-front" data-card="1" data-cursor="FLIP" aria-label="Show card 2: Palace">
+                <button type="button" class="hand-card is-front" data-card="1" data-cursor="FLIP" aria-label="Show card 2">
                   <img src="shots/card-2-halftone.png" alt="Shazeb at Jaipur palace in halftone motion-trail style" decoding="async">
-                  <span class="card-chip">02 / PALACE</span>
                 </button>
-                <button type="button" class="hand-card" data-card="2" data-cursor="FLIP" aria-label="Show card 3: Amber Fort">
+                <button type="button" class="hand-card" data-card="2" data-cursor="FLIP" aria-label="Show card 3">
                   <img src="shots/card-3-y2k.png" alt="Shazeb by Amber Fort at night in Y2K orange chrome poster style" decoding="async">
-                  <span class="card-chip">03 / SH&#9733;Z</span>
                 </button>
               </div>
-              <div class="hand-meta"><span data-hand-count>[ 02 / 03 ]</span><span data-hand-label>PALACE</span><span class="hand-hint">CLICK TO SHUFFLE</span></div>
+              <div class="hand-meta"><span class="hand-hint">CLICK TO SHUFFLE</span></div>
             </div>
           </div>
         </div>
@@ -48,9 +45,6 @@
   // Interactive fanned "holding cards" shuffle + subtle 3D hover tilt
   const hand = about.querySelector('.card-hand')
   const handCards = [...about.querySelectorAll('.hand-card')]
-  const handCount = about.querySelector('[data-hand-count]')
-  const handLabel = about.querySelector('[data-hand-label]')
-  const cardTitles = ['PEAK', 'PALACE', 'AMBER FORT']
   let order = [0, 1, 2] // left, center(front), right
 
   function layoutHand() {
@@ -59,8 +53,6 @@
       card.dataset.slot = String(slot)
       card.classList.toggle('is-front', slot === 1)
     })
-    if (handCount) handCount.textContent = `[ 0${order[1] + 1} / 03 ]`
-    if (handLabel) handLabel.textContent = cardTitles[order[1]]
   }
   layoutHand()
 

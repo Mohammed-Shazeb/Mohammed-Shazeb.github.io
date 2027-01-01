@@ -287,27 +287,6 @@
   pointer-events: none;
 }
 
-.card-chip {
-  position: absolute;
-  left: 11px;
-  bottom: 11px;
-  padding: 4px 7px;
-  border-radius: 4px;
-  background: rgba(5, 5, 5, 0.72);
-  color: #f4f3ec;
-  font: 500 10.5px/1 var(--font-mono);
-  letter-spacing: 0.08em;
-  pointer-events: none;
-  opacity: 0;
-  transform: translateY(4px);
-  transition: opacity 0.28s var(--ease-expo), transform 0.28s var(--ease-expo);
-}
-
-.hand-card:is(.is-front, :hover, :focus-visible) .card-chip {
-  opacity: 1;
-  transform: translateY(0);
-}
-
 /* Slot positions like holding a 3-card fan in your hand */
 .hand-card[data-slot="0"] {
   z-index: 1;
